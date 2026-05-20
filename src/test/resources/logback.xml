@@ -51,6 +51,9 @@
         </encoder>
 
     </appender>
+    
+     <!-- Your framework logs -->
+    <logger name="com.amalw" level="DEBUG"/>
 
     <!-- Selenium Logs Reduction -->
     <logger name="org.openqa.selenium" level="WARN"/>
